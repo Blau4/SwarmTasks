@@ -1,0 +1,4 @@
+ID             NAME               MODE         REPLICAS   IMAGE                                PORTS
+7y8yhk1us52o   projekt_backend    replicated   2/2        adrabalu/swarmtasks-backend:1.0.0    
+4zr058v55x2m   projekt_db         replicated   1/1        postgres:16.9-alpine                 
+oa7m0hdvnh8j   projekt_frontend   replicated   1/1        adrabalu/swarmtasks-frontend:1.0.0   *:8080->80/tcp

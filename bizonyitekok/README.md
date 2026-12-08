@@ -1,0 +1,2 @@
+# Saját futtatásból származó bizonyítékok
+

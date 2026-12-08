@@ -1,0 +1,4 @@
+ID             NAME                IMAGE                               NODE             DESIRED STATE   CURRENT STATE                ERROR     PORTS
+rdkxgkdw38m7   projekt_backend.1   adrabalu/swarmtasks-backend:1.0.0   docker-desktop   Running         Running 5 minutes ago                  
+6tly0cxi35mm   projekt_backend.2   adrabalu/swarmtasks-backend:1.0.0   docker-desktop   Running         Running 5 minutes ago                  
+auti80yiyy1r   projekt_backend.3   adrabalu/swarmtasks-backend:1.0.0   docker-desktop   Running         Running about a minute ago             

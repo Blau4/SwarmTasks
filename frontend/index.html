@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SwarmTasks – Feladatkezelő</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body><main>
+  <header><span class="eyebrow">DOCKER SWARM / CLOUD COMPUTING</span><h1>SwarmTasks</h1><p>Egyszerű, elosztott feladatkezelő.</p></header>
+  <section class="panel"><h2>Új feladat</h2><form id="task-form"><label for="title">Feladat neve</label><div class="entry"><input id="title" maxlength="200" required placeholder="Például: Swarm skálázás tesztelése"><button type="submit">Hozzáadás</button></div></form><p id="status" role="status" aria-live="polite"></p></section>
+  <section class="panel"><div class="heading"><h2>Feladatok <span id="count"></span></h2><button id="refresh" class="secondary">Frissítés</button></div><ul id="tasks"></ul><p id="empty" hidden>Még nincs rögzített feladat.</p></section>
+  <footer>API-konténer: <code id="instance">–</code><br>Demóalkalmazás – csak tesztadatokat használj.</footer>
+</main></body></html>
